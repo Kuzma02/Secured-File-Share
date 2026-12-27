@@ -1,6 +1,9 @@
+# Secured File Share
+
 [![Sponsored by Aleksandar Kuzmanović. Explore 158 storefront designs, preview an electronics catalogue, or hire me to adapt and launch your store.](sponsor.svg)](https://www.kuzmanovicaleksandar.com/en/enterprise-solutions)
 
-# Secured File Share
+[<img width="3168" height="792" alt="banner-linkedin-v2-hands-low" src="https://github.com/user-attachments/assets/564ead68-f076-44fa-b4fd-653c530b965c" />](https://www.kuzmanovicaleksandar.com/en)
+
 
 Secure File Sharing App is a comprehensive solution for secure file exchange, developed using the MERN (MongoDB, Express.js, React, Node.js) stack. This application enables users to share files with end-users with a high level of privacy and security. Featuring end-to-end encryption, password protection, input sanitization, brute force attack protection, protection against NoSQL injections, XSS attacks, and many other security measures, it stands as a modern web application designed to meet the highest standards of data protection.
 
